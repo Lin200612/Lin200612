@@ -22,7 +22,7 @@
 
 ## Связаться
 - Telegram: @iivarvar
-- Почта: ivarvar2014@mail.ru## Hi there 👋
+- Почта: ivarvar2014@mail.ru
 
 <!--
 **Lin200612/Lin200612** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
